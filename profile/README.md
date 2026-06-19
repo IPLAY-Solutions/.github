@@ -67,11 +67,12 @@ Our work spans the full delivery lifecycle: discovery and architecture, design, 
 
 ## 📦 Our work
 
-We build across web, cloud, and content platforms. Browse our public repositories in the **[Repositories](https://github.com/IPLAY-Solutions?tab=repositories)** tab above.
+We build across web, cloud, and content platforms — from marketing sites and e-commerce to custom business applications and gaming/esports technology.
 
-<!-- TODO: Pin 4–6 flagship repositories to this organization (Repositories tab → "Customize pins"),
-     and/or feature them here with a one-line description and link each, e.g.:
-     - [project-name](https://github.com/IPLAY-Solutions/project-name) — one-line description. -->
+🔗 **Explore our work:** **[iplaysolutions.com](https://www.iplaysolutions.com)** — services, case studies, and the team behind them.
+
+<!-- When you're ready to showcase code publicly, pin flagship repos to the org
+     (Repositories tab → "Customize pins") or feature them here with one-line descriptions. -->
 
 ---
 
